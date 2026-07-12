@@ -1,0 +1,126 @@
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background: transparent; 
+  color: #fff; 
+  overflow-x: hidden;
+}
+
+
+
+
+
+
+header {
+  text-align: center;
+  
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  text-shadow: 0 0 15px #00ffff; 
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  font-style: italic;
+  color: #d6e4f0;
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #007bff; }
+  to { text-shadow: 0 0 20px #00ffff; }
+}
+
+
+main {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  background: rgba(122, 74, 74, 0.141); 
+  border-radius: 10px;
+}
+
+
+section {
+  margin-bottom: 2rem;
+}
+
+section h2 {
+  color: #a7c7e7;
+  border-bottom: 2px solid #a7c7e7;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+
+ul {
+  list-style-type: square;
+  padding-left: 1.5rem;
+}
+
+ol {
+  padding-left: 1.5rem;
+}
+
+dl dt {
+  font-weight: bold;
+  margin-top: 0.5rem;
+  color: #d6e4f0;
+}
+
+dl dd {
+  margin-left: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+
+section div {
+  background: rgba(255,255,255,0.15);
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+section div p {
+  margin-bottom: 1rem;
+}
+
+section div span {
+  color: #6c5ce7; 
+}
+
+section div strong {
+  color: #fff;
+}
+
+section div em {
+  color: #00ffff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(0,0,0,0.6);
+  margin-top: 2rem;
+  border-top: 2px solid #a7c7e7;
+}
+
+
+#bg-video {
+  position: fixed;
+  top: 0; left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1; 
+}
+
+
+
+
+

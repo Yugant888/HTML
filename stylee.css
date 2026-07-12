@@ -1,0 +1,195 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#222;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(135deg,#006633,#d40000);
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+    font-style:italic;
+}
+
+/* Navigation */
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffe600;
+}
+
+/* Main */
+
+main{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+/* Content Boxes */
+
+div{
+    background:white;
+    margin-bottom:30px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+section{
+    margin-bottom:25px;
+}
+
+section:last-child{
+    margin-bottom:0;
+}
+
+h2{
+    color:#006633;
+    margin-bottom:15px;
+    border-left:6px solid #d40000;
+    padding-left:12px;
+}
+
+p{
+    text-align:justify;
+    font-size:17px;
+}
+
+/* Images */
+
+img{
+    display:block;
+    margin:25px auto;
+    width:100%;
+    max-width:550px;
+    border-radius:15px;
+    border:5px solid #006633;
+    transition:.4s;
+}
+
+img:hover{
+    transform:scale(1.03);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+/* Lists */
+
+ul,
+ol{
+    margin-left:30px;
+    margin-top:15px;
+}
+
+li{
+    margin:10px 0;
+    font-size:17px;
+}
+
+/* Description List */
+
+dl{
+    margin-top:15px;
+}
+
+dt{
+    font-weight:bold;
+    color:#d40000;
+    margin-top:15px;
+}
+
+dd{
+    margin-left:20px;
+    margin-bottom:10px;
+}
+
+/* Links */
+
+a{
+    color:#006633;
+}
+
+a:hover{
+    color:#d40000;
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+footer a{
+    color:#ffe600;
+    text-decoration:none;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    div{
+        padding:20px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    p,
+    li{
+        font-size:16px;
+    }
+}
